@@ -1,33 +1,37 @@
-# Здравствуйте 👋
-## О себе
-Меня зовут Горенков Даниил изучаю Python с 2021 года в области ML. Имею высшее техническое образование ("Инженер путей сообщения").
-- 🔭 В данный момент учусь в аспирантуре и пишу диссертацию на тему внедерения Искусственного интеллекта для диагностирования неисправностей на поверхности катания колес вагонов;
-- 🌱 В ноябре 2023 года закончил курсы от "Karpov.courses" по направлению "Start ML". На курсах получил достаточно широкие знания в области ML и DL, также узнал основы PostgreSQL. Финальный проект курсов - это создание сервиса рекомендательной системы. Проект можно посмотреть по ссылке "https://github.com/daniilgorenkov/RecSys-final-project" или в репозиториях моего профиля по названию "RecSys-final-project";
-- ⚡ Ко всему вышеперечисленному хочу добавить, что в совершенстве знаю Испанский язык (C1), Английский на уровне (B2). 4 раза становился чемпионом мира по карате, имею 2 дан.
-- ⚡ В железнодорожной области могу заниматься динамическим моделированием вагонов и чертежами 
-## Languages and tools
-![Image alt](https://github.com/daniilgorenkov/daniilgorenkov/blob/main/pandas_logo.png) ![Image alt](https://github.com/daniilgorenkov/daniilgorenkov/blob/main/NumPy_logo.png) 
-![Image alt](https://github.com/daniilgorenkov/daniilgorenkov/blob/main/scikit-learn.png) ![Image alt](https://github.com/daniilgorenkov/daniilgorenkov/blob/main/CatBoostLogo.png) 
-![Image alt](https://github.com/daniilgorenkov/daniilgorenkov/blob/main/light_gbm_logo.png) ![Image alt](https://github.com/daniilgorenkov/daniilgorenkov/blob/main/xgboost_logo.png)
-![Image alt](https://github.com/daniilgorenkov/daniilgorenkov/blob/main/AirflowLogo.png) ![Image alt](https://github.com/daniilgorenkov/daniilgorenkov/blob/main/fastapi_logo.png)
-![Image alt](https://github.com/daniilgorenkov/daniilgorenkov/blob/main/hf_logo.png) ![Image alt](https://github.com/daniilgorenkov/daniilgorenkov/blob/main/pytorch_logo.png)
-![Image alt](https://github.com/daniilgorenkov/daniilgorenkov/blob/main/seaborn_logo.png) ![Image alt](https://github.com/daniilgorenkov/daniilgorenkov/blob/main/matplotlib_logo.png)
-![Image alt](https://github.com/daniilgorenkov/daniilgorenkov/blob/main/keras_tf_logo.png) ![Image alt](https://github.com/daniilgorenkov/daniilgorenkov/blob/main/postrgesql_logo.png)
-## Контакты
-📫 Для связи можно написать на почту gorenkov.daniil@gmail.com или в tg: https://t.me/DaniilGorenkov
-## Сертификат о прохождении курсов
-![Image alt](https://github.com/daniilgorenkov/daniilgorenkov/blob/main/Сертификат%20о%20прохождении%20курсов%20Start%20ML_page.jpg)
-<!--
-**daniilgorenkov/daniilgorenkov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Daniil Gorenkov
 
-Here are some ideas to get you started:
+**Machine Learning / Applied AI Engineer**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build and optimize production ML and AI systems, with a focus on reliability, performance, and maintainability. I have 5+ years of professional experience spanning advertising ML, LLM applications, and intelligent document processing.
+
+## Areas of expertise
+
+- **LLM engineering:** production RAG, agentic workflows, source attribution, structured outputs, evaluation, and LoRA fine-tuning.
+- **Document AI:** OCR, document preprocessing, layout analysis, table and formula recognition, and pipeline benchmarking.
+- **Inference engineering:** self-hosted LLMs, vLLM, ONNX Runtime, quantization, and GPU memory optimization.
+- **Applied ML:** click prediction, advertising auctions, recommendation systems, and deep learning.
+- **Software engineering:** modular Python services, asynchronous APIs, Docker, monitoring, and CI/CD.
+
+## Selected public projects
+
+- [spec-previewer](https://github.com/daniilgorenkov/spec-previewer) — a project for visualizing software specifications and their structure.
+- [RecSys-final-project](https://github.com/daniilgorenkov/RecSys-final-project) — a recommendation system service developed as part of an ML course.
+
+## Technology stack
+
+Python · PyTorch · CatBoost · Transformers · LangGraph · vLLM · ONNX Runtime · Docling · RapidOCR · FastAPI · Docker · Linux · SQL · ClickHouse · Redis · Qdrant · FAISS
+
+## Research and interests
+
+My doctoral research focuses on machine learning methods for detecting railway wheel tread defects. My current engineering interests include evidence-grounded AI systems, efficient document processing, self-hosted LLM infrastructure, and spec-driven development.
+
+Outside engineering, I am a four-time world karate champion and hold a second dan.
+
+## Collaboration
+
+Open to remote part-time, freelance, and contract projects in applied AI and machine learning.
+
+Languages: Russian (native), English (technical and professional communication), Spanish (advanced).
+
+- Email: [gorenkov.daniil@gmail.com](mailto:gorenkov.daniil@gmail.com)
+- Telegram: [@DaniilGorenkov](https://t.me/DaniilGorenkov)
